@@ -2,8 +2,6 @@
 
 Python simulations of lecture examples and problem-set problems from **ME104 (Engineering Mechanics II: Dynamics) at UC Berkeley, taught by Prof. Ken Kamrin**, built to study for the final.
 
-All problems and lecture setups are Prof. Kamrin's. The idea of turning the lecture examples into simulations came from [kianteymouri/me104_simulations](https://github.com/kianteymouri/me104_simulations) (MATLAB).
-
 What this version adds:
 
 - **The derivation lives in the file.** Each script opens with the setup, the free-body or energy reasoning, and the equations of motion, written the way you'd write them on an exam.
