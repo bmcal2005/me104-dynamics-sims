@@ -37,7 +37,7 @@ Parameters are constants at the top of each file. Change them and rerun.
 | `l40_double_pendulum` | Lagrange's equations | Chaos: a twin started 0.001 rad away splits off after ~3 s | KE + PE |
 | `pset1_fireworks` | Quadratic drag | Two drag levels; drag drops the best launch angle below 45° | c = 0 vs parabola |
 | `pset6_triple_pendulum` | Lagrange, 3 DOF | m, 2m, 3m on l, 2l, 3l | KE + PE |
-| `pset6_cylinders_in_halfpipe` | Lagrange + rolling | Rolling adds spin KE: ¾ m(R − r)²α̇² per cylinder | KE + PE |
+| `pset6_cylinders_in_halfpipe` | Lagrange + rolling | Rolling adds spin KE: ¾ m(R - r)²α̇² per cylinder | KE + PE |
 
 Lecture numbers follow the course numbering of the examples; adjust them if your notes differ.
 
