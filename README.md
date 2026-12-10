@@ -25,7 +25,7 @@ Parameters are constants at the top of each file. Change them and rerun.
 |---|---|---|---|
 | `l02_car_on_incline` | Constraint kinematics | The car always moves faster than the rope (v / cos ψ) and speeds up sharply under the pulley | closed-form ṡ vs numerical |
 | `l06_ball_in_spinning_tube` | Polar coordinates, drag | The ball always flies out; the wall force is pure Coriolis, 2mṙω | closed-form r(t) vs ODE solve |
-| `l07_block_lifted_by_rope` | Newton + work – energy | Minimum tension T_min to lift the block level with the supports | KE + PE - work by T |
+| `l07_block_lifted_by_rope` | Newton + work - energy | Minimum tension T_min to lift the block level with the supports | KE + PE - work by T |
 | `l08_mass_on_spring_table` | Central force, polar | Rosette orbit; speeds up whenever r shrinks | angular momentum, KE + PE |
 | `l09_stick_slip_block` | Static vs kinetic friction | Sawtooth stick-slip, with mode switching done by events instead of a velocity tolerance | slip count, peak speed |
 | `l12_ball_in_spinning_cone` | Cylindrical coordinates, friction relative to a moving surface | Ball slides down, gets spun up, then climbs out | normal force from eliminating r̈ |
