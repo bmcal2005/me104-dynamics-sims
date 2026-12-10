@@ -6,7 +6,7 @@ What this version adds:
 
 - **The derivation lives in the file.** Each script opens with the setup, the free-body or energy reasoning, and the equations of motion, written the way you'd write them on an exam.
 - **Every sim checks itself.** It prints a quantity that physics says must hold: energy or angular momentum stays constant, the numerical answer matches the closed form, or the velocity-analysis formula matches a numerical derivative. If the derivation were wrong, the check would fail.
-- **Lagrange problems are set up from KE and PE.** `common.lagrange_eom` takes KE and PE (sympy) and does the Euler–Lagrange step, so the code follows the same steps you'd do on paper.
+- **Lagrange problems are set up from KE and PE.** `common.lagrange_eom` takes KE and PE (sympy) and does the Euler-Lagrange step, so the code follows the same steps you'd do on paper.
 
 ## Run it
 
