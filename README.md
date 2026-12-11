@@ -47,5 +47,5 @@ Lecture numbers follow the course numbering of the examples; adjust them if your
 sims/common.py      animation, the "did it stay constant?" report, Lagrange helper
 sims/lNN_*.py       lecture examples (NN = lecture number)
 sims/psetN_*.py     problem-set problems
-render_all.p       run everything, write gifs/
+render_all.py       run everything, write gifs/
 ```
