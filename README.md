@@ -41,7 +41,7 @@ Parameters are constants at the top of each file. Change them and rerun.
 
 Lecture numbers follow the course numbering of the examples; adjust them if your notes differ.
 
-## Lay
+## La
 
 ```
 sims/common.py      animation, the "did it stay constant?" report, Lagrange helper
